@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+    <h2>JavaScript async/await</h2>
+    
+    <h1 id="result"></h1>
+
+    <script>
+        async function product(a,b) {
+            let respnse = await a * b;
+            display (rsponse);
+        }
+
+        function display(some) {
+            document.getElementById(some).innerHTML= some;
+        }
+    </script>
+    
+</body>
+</html>
